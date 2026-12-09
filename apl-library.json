@@ -1,20 +1,20 @@
 {
-  "name": "valkey_glide_sync",
-  "package": "valkey-glide-sync",
-  "version": "1.0.0",
-  "title": "مكتبة valkey_glide_sync — مكتبة glide_sync للغة APL للغة APL",
-  "description": "مكتبة glide_sync للغة APL. كلمات عربية للغة APL تلف حزمة glide_sync.",
-  "entry": "valkey_glide_sync_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "valkey-glide-sync"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "valkey_glide_sync"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-valkey_glide_sync"
+ "name": "valkey_glide_sync",
+ "package": "valkey-glide-sync",
+ "version": "1.0.0",
+ "title": "مكتبة valkey_glide_sync للغة APL",
+ "description": "مكتبة glide_sync للغة APL. كلمات عربية للغة APL تلف حزمة glide_sync.",
+ "entry": "valkey_glide_sync_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "valkey-glide-sync"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "valkey_glide_sync"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-valkey_glide_sync"
 }
